@@ -1,3 +1,5 @@
+<img width="2816" height="1536" alt="workflow_mail" src="https://github.com/user-attachments/assets/9fcb7b04-31e3-4423-b08d-dc821445bab6" />
+
 ✉️ SmartMail – Think Less, Send Smart
 SmartMail is an AI-powered auto email responder built with Streamlit. It helps you quickly draft and send professional, friendly, apologetic, or persuasive replies without overthinking. Just paste the email you received, choose the tone, and let SmartMail do the rest!
 
