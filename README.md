@@ -6,9 +6,12 @@ SmartMail is an AI-powered auto email responder built with Streamlit. It helps y
 2.Features
  AI-generated responses tailored to the email context
 
+
 *Tone customization – Professional, Friendly, Apologetic, or Persuasive
 
+
 *One-click send directly to the recipient
+
 
 *Streamlit UI – clean, responsive, and user-friendly
 
