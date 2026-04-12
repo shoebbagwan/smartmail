@@ -3,10 +3,11 @@
 ✉️ SmartMail – Think Less, Send Smart
 SmartMail is an AI-powered auto email responder built with Streamlit. It helps you quickly draft and send professional, friendly, apologetic, or persuasive replies without overthinking. Just paste the email you received, choose the tone, and let SmartMail do the rest!
 
-2.Features
+2. Features
+
  AI-generated responses tailored to the email context
 
-
+ 
 *Tone customization – Professional, Friendly, Apologetic, or Persuasive
 
 
@@ -26,6 +27,7 @@ SmartMail/
 │── README.md                # Project documentation
 
 3.Installation
+
 Clone the repository:
 
 git clone https://github.com/your-username/SmartMail.git
